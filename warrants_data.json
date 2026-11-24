@@ -79725,7 +79725,7 @@
     "stock_id": "臺股指數",
     "strike": 42814.6,
     "ratio": 0.1,
-    "expiry": "1161118",
+    "expiry": "1151124",
     "market": "上市",
     "opt_type": "P"
   },
@@ -110853,7 +110853,7 @@
     "w_code": "04042C",
     "w_name": "臺股指元大6B牛07",
     "stock_id": "臺股指數",
-    "strike": 30628.3,
+    "strike": 32697.05,
     "ratio": 0.1,
     "expiry": "1161122",
     "market": "上市",
@@ -146683,7 +146683,7 @@
     "w_code": "043695",
     "w_name": "美時永豐66購02",
     "stock_id": "1795",
-    "strike": 152.25,
+    "strike": 121.38,
     "ratio": 35.0,
     "expiry": "1160622",
     "market": "上市",
@@ -146723,7 +146723,7 @@
     "w_code": "043699",
     "w_name": "智邦永豐65購07",
     "stock_id": "2345",
-    "strike": 1845.0,
+    "strike": 1545.08,
     "ratio": 4.0,
     "expiry": "1160520",
     "market": "上市",
@@ -146753,7 +146753,7 @@
     "w_code": "043701",
     "w_name": "聯發科永豐66購08",
     "stock_id": "2454",
-    "strike": 5025.0,
+    "strike": 4370.28,
     "ratio": 2.0,
     "expiry": "1160622",
     "market": "上市",
@@ -146763,7 +146763,7 @@
     "w_code": "043702",
     "w_name": "華新科永豐65購06",
     "stock_id": "2492",
-    "strike": 281.25,
+    "strike": 222.75,
     "ratio": 20.0,
     "expiry": "1160520",
     "market": "上市",
@@ -146773,7 +146773,7 @@
     "w_code": "043703",
     "w_name": "華新科永豐66購01",
     "stock_id": "2492",
-    "strike": 281.25,
+    "strike": 243.0,
     "ratio": 20.0,
     "expiry": "1160622",
     "market": "上市",
@@ -146783,7 +146783,7 @@
     "w_code": "043704",
     "w_name": "萬海永豐65購03",
     "stock_id": "2615",
-    "strike": 142.5,
+    "strike": 108.19,
     "ratio": 80.0,
     "expiry": "1160520",
     "market": "上市",
@@ -146793,7 +146793,7 @@
     "w_code": "043705",
     "w_name": "智原永豐67購02",
     "stock_id": "3035",
-    "strike": 234.0,
+    "strike": 201.53,
     "ratio": 35.0,
     "expiry": "1160722",
     "market": "上市",
@@ -146803,7 +146803,7 @@
     "w_code": "043706",
     "w_name": "臻鼎永豐65購10",
     "stock_id": "4958",
-    "strike": 465.0,
+    "strike": 400.2,
     "ratio": 23.0,
     "expiry": "1160520",
     "market": "上市",
@@ -146813,7 +146813,7 @@
     "w_code": "043707",
     "w_name": "汎銓永豐65購07",
     "stock_id": "6830",
-    "strike": 469.5,
+    "strike": 355.58,
     "ratio": 13.0,
     "expiry": "1160520",
     "market": "上市",
@@ -146853,7 +146853,7 @@
     "w_code": "043710",
     "w_name": "川湖元大65購13",
     "stock_id": "2059",
-    "strike": 8025.0,
+    "strike": 5920.0,
     "ratio": 1.0,
     "expiry": "1160520",
     "market": "上市",
@@ -146973,7 +146973,7 @@
     "w_code": "043721",
     "w_name": "台光電元大65購26",
     "stock_id": "2383",
-    "strike": 4215.0,
+    "strike": 3242.5,
     "ratio": 2.0,
     "expiry": "1160520",
     "market": "上市",
@@ -147053,7 +147053,7 @@
     "w_code": "043729",
     "w_name": "欣興元大65購33",
     "stock_id": "3037",
-    "strike": 805.5,
+    "strike": 585.5,
     "ratio": 8.0,
     "expiry": "1160520",
     "market": "上市",
@@ -149450,6 +149450,36 @@
     "opt_type": "C"
   },
   {
+    "w_code": "043947",
+    "w_name": "亞翔中信67購02",
+    "stock_id": "6139",
+    "strike": 820.0,
+    "ratio": 14.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043948",
+    "w_name": "臺股指中信65購11",
+    "stock_id": "臺股指數",
+    "strike": 38000.0,
+    "ratio": 0.1,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043949",
+    "w_name": "臺股指中信65購12",
+    "stock_id": "臺股指數",
+    "strike": 41688.0,
+    "ratio": 0.2,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04394T",
     "w_name": "萬海元大63售02",
     "stock_id": "2615",
@@ -149460,12 +149490,72 @@
     "opt_type": "P"
   },
   {
+    "w_code": "043950",
+    "w_name": "台灣50國票65購09",
+    "stock_id": "0050",
+    "strike": 87.5,
+    "ratio": 200.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043951",
+    "w_name": "T50正2國票65購07",
+    "stock_id": "00631L",
+    "strike": 23.0,
+    "ratio": 400.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043952",
+    "w_name": "大成鋼國票66購03",
+    "stock_id": "2027",
+    "strike": 52.0,
+    "ratio": 220.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043953",
+    "w_name": "上銀國票66購02",
+    "stock_id": "2049",
+    "strike": 360.0,
+    "ratio": 38.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "043954",
     "w_name": "jpp元大5B購02",
     "stock_id": "5284",
     "strike": 301.01,
     "ratio": 8.0,
     "expiry": "1151106",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043955",
+    "w_name": "台達電國票65購11",
+    "stock_id": "2308",
+    "strike": 1050.0,
+    "ratio": 5.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043956",
+    "w_name": "楠梓電國票65購07",
+    "stock_id": "2316",
+    "strike": 110.0,
+    "ratio": 80.0,
+    "expiry": "1160521",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149480,6 +149570,26 @@
     "opt_type": "C"
   },
   {
+    "w_code": "043958",
+    "w_name": "宏碁國票65購04",
+    "stock_id": "2353",
+    "strike": 30.0,
+    "ratio": 400.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043959",
+    "w_name": "微星國票66購04",
+    "stock_id": "2377",
+    "strike": 140.0,
+    "ratio": 62.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04395T",
     "w_name": "緯穎國票65售03",
     "stock_id": "6669",
@@ -149490,12 +149600,102 @@
     "opt_type": "P"
   },
   {
+    "w_code": "043960",
+    "w_name": "漢唐國票65購05",
+    "stock_id": "2404",
+    "strike": 900.0,
+    "ratio": 12.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043961",
+    "w_name": "一詮國票65購02",
+    "stock_id": "2486",
+    "strike": 135.0,
+    "ratio": 50.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043962",
+    "w_name": "智原國票66購04",
+    "stock_id": "3035",
+    "strike": 220.0,
+    "ratio": 54.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043963",
+    "w_name": "京鼎國票66購02",
+    "stock_id": "3413",
+    "strike": 320.0,
+    "ratio": 36.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043964",
+    "w_name": "智伸科國票66購01",
+    "stock_id": "4551",
+    "strike": 160.0,
+    "ratio": 60.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "043965",
     "w_name": "至上元大5A購02",
     "stock_id": "8112",
     "strike": 101.17,
     "ratio": 79.0,
     "expiry": "1151007",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043966",
+    "w_name": "大銀國票66購01",
+    "stock_id": "4576",
+    "strike": 220.0,
+    "ratio": 60.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043967",
+    "w_name": "和碩國票66購02",
+    "stock_id": "4938",
+    "strike": 100.0,
+    "ratio": 200.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043968",
+    "w_name": "力成國票66購03",
+    "stock_id": "6239",
+    "strike": 240.0,
+    "ratio": 54.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043969",
+    "w_name": "保瑞國票65購04",
+    "stock_id": "6472",
+    "strike": 310.0,
+    "ratio": 35.0,
+    "expiry": "1160521",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149510,12 +149710,102 @@
     "opt_type": "P"
   },
   {
+    "w_code": "043970",
+    "w_name": "保瑞國票67購01",
+    "stock_id": "6472",
+    "strike": 380.0,
+    "ratio": 40.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043971",
+    "w_name": "汎銓國票65購04",
+    "stock_id": "6830",
+    "strike": 325.0,
+    "ratio": 20.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "043972",
     "w_name": "台積電永豐5B購04",
     "stock_id": "2330",
     "strike": 2163.46,
     "ratio": 18.0,
     "expiry": "1151109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043973",
+    "w_name": "汎銓國票67購01",
+    "stock_id": "6830",
+    "strike": 375.0,
+    "ratio": 20.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043974",
+    "w_name": "天二國票66購02",
+    "stock_id": "6834",
+    "strike": 110.0,
+    "ratio": 50.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043975",
+    "w_name": "矽創國票66購01",
+    "stock_id": "8016",
+    "strike": 340.0,
+    "ratio": 40.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043976",
+    "w_name": "潤泰新國票65購04",
+    "stock_id": "9945",
+    "strike": 28.0,
+    "ratio": 300.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043977",
+    "w_name": "台灣50永豐65購11",
+    "stock_id": "0050",
+    "strike": 80.0,
+    "ratio": 60.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043978",
+    "w_name": "T50正2永豐68購01",
+    "stock_id": "00631L",
+    "strike": 24.0,
+    "ratio": 200.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043979",
+    "w_name": "T50正2永豐68購02",
+    "stock_id": "00631L",
+    "strike": 27.0,
+    "ratio": 200.0,
+    "expiry": "1160823",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149530,12 +149820,92 @@
     "opt_type": "P"
   },
   {
+    "w_code": "043980",
+    "w_name": "T50正2永豐68購03",
+    "stock_id": "00631L",
+    "strike": 30.0,
+    "ratio": 250.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043981",
+    "w_name": "T50正2永豐6B購01",
+    "stock_id": "00631L",
+    "strike": 22.5,
+    "ratio": 200.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043982",
+    "w_name": "群臺2X永豐68購03",
+    "stock_id": "00685L",
+    "strike": 8.0,
+    "ratio": 1000.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043983",
+    "w_name": "群臺2X永豐68購04",
+    "stock_id": "00685L",
+    "strike": 9.0,
+    "ratio": 1000.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043984",
+    "w_name": "美費半永豐65購04",
+    "stock_id": "00830",
+    "strike": 65.1,
+    "ratio": 100.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "043985",
     "w_name": "世芯中信5B購02",
     "stock_id": "3661",
     "strike": 4961.25,
     "ratio": 1.0,
     "expiry": "1151109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043986",
+    "w_name": "南亞永豐65購17",
+    "stock_id": "1303",
+    "strike": 200.0,
+    "ratio": 50.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043987",
+    "w_name": "南亞永豐66購07",
+    "stock_id": "1303",
+    "strike": 280.0,
+    "ratio": 20.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043988",
+    "w_name": "南亞永豐66購08",
+    "stock_id": "1303",
+    "strike": 294.45,
+    "ratio": 40.0,
+    "expiry": "1160623",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149560,12 +149930,102 @@
     "opt_type": "P"
   },
   {
+    "w_code": "043990",
+    "w_name": "南亞永豐6B購01",
+    "stock_id": "1303",
+    "strike": 339.75,
+    "ratio": 40.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043991",
+    "w_name": "聯電永豐66購03",
+    "stock_id": "2303",
+    "strike": 100.0,
+    "ratio": 50.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "043992",
     "w_name": "台積電元富6B購01",
     "stock_id": "2330",
     "strike": 1778.2,
     "ratio": 50.0,
     "expiry": "1161109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043993",
+    "w_name": "台達電永豐66購06",
+    "stock_id": "2308",
+    "strike": 1100.0,
+    "ratio": 5.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043994",
+    "w_name": "華通永豐65購08",
+    "stock_id": "2313",
+    "strike": 175.0,
+    "ratio": 40.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043995",
+    "w_name": "鴻海永豐67購06",
+    "stock_id": "2317",
+    "strike": 215.0,
+    "ratio": 34.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043996",
+    "w_name": "國巨永豐66購08",
+    "stock_id": "2327",
+    "strike": 465.0,
+    "ratio": 23.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043997",
+    "w_name": "台積電永豐66購12",
+    "stock_id": "2330",
+    "strike": 2030.0,
+    "ratio": 5.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043998",
+    "w_name": "台積電永豐66購13",
+    "stock_id": "2330",
+    "strike": 2131.5,
+    "ratio": 5.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "043999",
+    "w_name": "台積電永豐66購14",
+    "stock_id": "2330",
+    "strike": 2233.0,
+    "ratio": 10.0,
+    "expiry": "1160623",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149580,12 +150040,102 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044000",
+    "w_name": "台積電永豐6B購02",
+    "stock_id": "2330",
+    "strike": 2131.5,
+    "ratio": 10.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044001",
+    "w_name": "金像電永豐65購08",
+    "stock_id": "2368",
+    "strike": 860.0,
+    "ratio": 5.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044002",
+    "w_name": "聯發科永豐7B購01",
+    "stock_id": "2454",
+    "strike": 5527.5,
+    "ratio": 2.0,
+    "expiry": "1171123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044003",
+    "w_name": "大立光永豐65購18",
+    "stock_id": "3008",
+    "strike": 3801.0,
+    "ratio": 1.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044004",
+    "w_name": "欣興永豐65購14",
+    "stock_id": "3037",
+    "strike": 600.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044005",
+    "w_name": "欣興永豐66購06",
+    "stock_id": "3037",
+    "strike": 650.0,
+    "ratio": 10.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044006",
+    "w_name": "貿聯永豐66購02",
+    "stock_id": "3665",
+    "strike": 1716.0,
+    "ratio": 4.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044007",
+    "w_name": "彩晶永豐65購02",
+    "stock_id": "6116",
+    "strike": 15.9,
+    "ratio": 380.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044008",
     "w_name": "台灣50國票5B購01",
     "stock_id": "0050",
     "strike": 83.31,
     "ratio": 1020.0,
     "expiry": "1151109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044009",
+    "w_name": "緯穎永豐66購05",
+    "stock_id": "6669",
+    "strike": 1512.5,
+    "ratio": 10.0,
+    "expiry": "1160623",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149600,6 +150150,106 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044010",
+    "w_name": "力積電永豐65購09",
+    "stock_id": "6770",
+    "strike": 72.75,
+    "ratio": 100.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044011",
+    "w_name": "富世達永豐65購06",
+    "stock_id": "6805",
+    "strike": 1500.0,
+    "ratio": 5.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044012",
+    "w_name": "新代永豐65購03",
+    "stock_id": "7750",
+    "strike": 1687.5,
+    "ratio": 4.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044013",
+    "w_name": "台灣50統一6B購01",
+    "stock_id": "0050",
+    "strike": 126.6,
+    "ratio": 8.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044014",
+    "w_name": "台灣50元大65購19",
+    "stock_id": "0050",
+    "strike": 90.0,
+    "ratio": 100.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044015",
+    "w_name": "台灣50元大65購20",
+    "stock_id": "0050",
+    "strike": 101.0,
+    "ratio": 150.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044016",
+    "w_name": "T50正2元大65購16",
+    "stock_id": "00631L",
+    "strike": 25.0,
+    "ratio": 200.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044017",
+    "w_name": "南亞元大65購20",
+    "stock_id": "1303",
+    "strike": 235.0,
+    "ratio": 25.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044018",
+    "w_name": "聯電元大65購37",
+    "stock_id": "2303",
+    "strike": 95.0,
+    "ratio": 100.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044019",
+    "w_name": "台達電元大65購39",
+    "stock_id": "2308",
+    "strike": 1000.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04401T",
     "w_name": "聯電元大63售05",
     "stock_id": "2303",
@@ -149608,6 +150258,106 @@
     "expiry": "1160304",
     "market": "上市",
     "opt_type": "P"
+  },
+  {
+    "w_code": "044020",
+    "w_name": "華通元大65購16",
+    "stock_id": "2313",
+    "strike": 185.0,
+    "ratio": 33.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044021",
+    "w_name": "台積電元大65購55",
+    "stock_id": "2330",
+    "strike": 2100.0,
+    "ratio": 25.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044022",
+    "w_name": "華邦電元大65購18",
+    "stock_id": "2344",
+    "strike": 95.0,
+    "ratio": 150.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044023",
+    "w_name": "智邦元大65購23",
+    "stock_id": "2345",
+    "strike": 1500.0,
+    "ratio": 20.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044024",
+    "w_name": "台光電元大65購27",
+    "stock_id": "2383",
+    "strike": 3000.0,
+    "ratio": 3.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044025",
+    "w_name": "南亞科元大65購37",
+    "stock_id": "2408",
+    "strike": 350.0,
+    "ratio": 25.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044026",
+    "w_name": "友達元大65購15",
+    "stock_id": "2409",
+    "strike": 25.0,
+    "ratio": 250.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044027",
+    "w_name": "聯發科元大65購39",
+    "stock_id": "2454",
+    "strike": 3700.0,
+    "ratio": 1.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044028",
+    "w_name": "大立光元大65購39",
+    "stock_id": "3008",
+    "strike": 4000.0,
+    "ratio": 1.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044029",
+    "w_name": "奇鋐元大65購16",
+    "stock_id": "3017",
+    "strike": 2350.0,
+    "ratio": 2.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
   },
   {
     "w_code": "04402T",
@@ -149620,6 +150370,106 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044030",
+    "w_name": "智原元大65購12",
+    "stock_id": "3035",
+    "strike": 170.0,
+    "ratio": 30.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044031",
+    "w_name": "緯創元大65購20",
+    "stock_id": "3231",
+    "strike": 155.0,
+    "ratio": 250.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044032",
+    "w_name": "貿聯元大65購27",
+    "stock_id": "3665",
+    "strike": 1450.0,
+    "ratio": 2.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044033",
+    "w_name": "臻鼎元大65購32",
+    "stock_id": "4958",
+    "strike": 350.0,
+    "ratio": 11.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044034",
+    "w_name": "力積電元大65購08",
+    "stock_id": "6770",
+    "strike": 54.0,
+    "ratio": 250.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044035",
+    "w_name": "臺股指元大65購44",
+    "stock_id": "臺股指數",
+    "strike": 40888.0,
+    "ratio": 0.3,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044036",
+    "w_name": "臺股指元大65購45",
+    "stock_id": "臺股指數",
+    "strike": 38888.0,
+    "ratio": 0.2,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044037",
+    "w_name": "T50正2國泰66購13",
+    "stock_id": "00631L",
+    "strike": 24.0,
+    "ratio": 300.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044038",
+    "w_name": "群臺2X國泰67購01",
+    "stock_id": "00685L",
+    "strike": 9.0,
+    "ratio": 1000.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044039",
+    "w_name": "群臺2X國泰68購02",
+    "stock_id": "00685L",
+    "strike": 10.0,
+    "ratio": 1000.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04403T",
     "w_name": "光寶科群益63售07",
     "stock_id": "2301",
@@ -149630,6 +150480,106 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044040",
+    "w_name": "上銀國泰66購01",
+    "stock_id": "2049",
+    "strike": 320.0,
+    "ratio": 45.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044041",
+    "w_name": "國巨國泰66購05",
+    "stock_id": "2327",
+    "strike": 320.0,
+    "ratio": 25.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044042",
+    "w_name": "國巨國泰66購06",
+    "stock_id": "2327",
+    "strike": 340.0,
+    "ratio": 20.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044043",
+    "w_name": "台積電國泰66購07",
+    "stock_id": "2330",
+    "strike": 2300.0,
+    "ratio": 5.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044044",
+    "w_name": "技嘉國泰66購04",
+    "stock_id": "2376",
+    "strike": 280.0,
+    "ratio": 30.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044045",
+    "w_name": "南亞科國泰66購03",
+    "stock_id": "2408",
+    "strike": 350.0,
+    "ratio": 35.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044046",
+    "w_name": "強茂國泰66購02",
+    "stock_id": "2481",
+    "strike": 100.0,
+    "ratio": 90.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044047",
+    "w_name": "新興國泰66購01",
+    "stock_id": "2605",
+    "strike": 31.5,
+    "ratio": 350.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044048",
+    "w_name": "大立光國泰66購04",
+    "stock_id": "3008",
+    "strike": 4200.0,
+    "ratio": 3.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044049",
+    "w_name": "弘憶股國泰66購02",
+    "stock_id": "3312",
+    "strike": 37.0,
+    "ratio": 200.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04404T",
     "w_name": "台達電群益65售01",
     "stock_id": "2308",
@@ -149638,6 +150588,26 @@
     "expiry": "1160504",
     "market": "上市",
     "opt_type": "P"
+  },
+  {
+    "w_code": "044050",
+    "w_name": "大聯大國泰66購01",
+    "stock_id": "3702",
+    "strike": 90.0,
+    "ratio": 100.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044051",
+    "w_name": "天二國泰66購01",
+    "stock_id": "6834",
+    "strike": 90.0,
+    "ratio": 120.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
   },
   {
     "w_code": "044052",
@@ -149660,6 +150630,66 @@
     "opt_type": "C"
   },
   {
+    "w_code": "044054",
+    "w_name": "新代國泰66購04",
+    "stock_id": "7750",
+    "strike": 1255.0,
+    "ratio": 4.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044055",
+    "w_name": "矽創國泰66購01",
+    "stock_id": "8016",
+    "strike": 275.0,
+    "ratio": 25.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044056",
+    "w_name": "勤誠國泰66購03",
+    "stock_id": "8210",
+    "strike": 490.0,
+    "ratio": 15.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044057",
+    "w_name": "T50正2群益67購06",
+    "stock_id": "00631L",
+    "strike": 23.0,
+    "ratio": 300.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044058",
+    "w_name": "台股增群益66購01",
+    "stock_id": "00981A",
+    "strike": 20.0,
+    "ratio": 800.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044059",
+    "w_name": "南亞群益65購12",
+    "stock_id": "1303",
+    "strike": 218.0,
+    "ratio": 42.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04405T",
     "w_name": "金像電群益63售08",
     "stock_id": "2368",
@@ -149668,6 +150698,106 @@
     "expiry": "1160304",
     "market": "上市",
     "opt_type": "P"
+  },
+  {
+    "w_code": "044060",
+    "w_name": "上銀群益65購03",
+    "stock_id": "2049",
+    "strike": 237.0,
+    "ratio": 54.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044061",
+    "w_name": "川湖群益66購03",
+    "stock_id": "2059",
+    "strike": 7530.0,
+    "ratio": 1.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044062",
+    "w_name": "華通群益65購05",
+    "stock_id": "2313",
+    "strike": 154.0,
+    "ratio": 68.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044063",
+    "w_name": "華通群益65購06",
+    "stock_id": "2313",
+    "strike": 164.0,
+    "ratio": 70.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044064",
+    "w_name": "鴻海群益65購06",
+    "stock_id": "2317",
+    "strike": 212.0,
+    "ratio": 116.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044065",
+    "w_name": "國巨群益65購10",
+    "stock_id": "2327",
+    "strike": 297.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044066",
+    "w_name": "台積電群益65購20",
+    "stock_id": "2330",
+    "strike": 2040.0,
+    "ratio": 13.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044067",
+    "w_name": "台積電群益65購21",
+    "stock_id": "2330",
+    "strike": 2140.0,
+    "ratio": 15.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044068",
+    "w_name": "智邦群益66購10",
+    "stock_id": "2345",
+    "strike": 1650.0,
+    "ratio": 6.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044069",
+    "w_name": "金像電群益65購08",
+    "stock_id": "2368",
+    "strike": 865.0,
+    "ratio": 14.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
   },
   {
     "w_code": "04406T",
@@ -149680,6 +150810,106 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044070",
+    "w_name": "台光電群益65購06",
+    "stock_id": "2383",
+    "strike": 3450.0,
+    "ratio": 1.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044071",
+    "w_name": "台光電群益66購02",
+    "stock_id": "2383",
+    "strike": 2800.0,
+    "ratio": 4.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044072",
+    "w_name": "研華群益65購02",
+    "stock_id": "2395",
+    "strike": 570.0,
+    "ratio": 21.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044073",
+    "w_name": "漢唐群益65購05",
+    "stock_id": "2404",
+    "strike": 910.0,
+    "ratio": 15.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044074",
+    "w_name": "漢唐群益66購02",
+    "stock_id": "2404",
+    "strike": 1030.0,
+    "ratio": 11.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044075",
+    "w_name": "京元電群益65購10",
+    "stock_id": "2449",
+    "strike": 162.0,
+    "ratio": 70.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044076",
+    "w_name": "聯發科群益65購22",
+    "stock_id": "2454",
+    "strike": 3520.0,
+    "ratio": 1.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044077",
+    "w_name": "聯發科群益69購02",
+    "stock_id": "2454",
+    "strike": 3660.0,
+    "ratio": 1.0,
+    "expiry": "1160923",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044078",
+    "w_name": "長榮群益66購03",
+    "stock_id": "2603",
+    "strike": 245.0,
+    "ratio": 72.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044079",
+    "w_name": "萬海群益68購01",
+    "stock_id": "2615",
+    "strike": 104.0,
+    "ratio": 100.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04407T",
     "w_name": "臺股指元大63售44",
     "stock_id": "臺股指數",
@@ -149688,6 +150918,96 @@
     "expiry": "1160304",
     "market": "上市",
     "opt_type": "P"
+  },
+  {
+    "w_code": "044080",
+    "w_name": "晶豪科群益67購11",
+    "stock_id": "3006",
+    "strike": 190.0,
+    "ratio": 56.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044081",
+    "w_name": "奇鋐群益65購07",
+    "stock_id": "3017",
+    "strike": 2310.0,
+    "ratio": 2.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044082",
+    "w_name": "奇鋐群益66購05",
+    "stock_id": "3017",
+    "strike": 2430.0,
+    "ratio": 5.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044083",
+    "w_name": "德律群益65購04",
+    "stock_id": "3030",
+    "strike": 231.0,
+    "ratio": 58.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044084",
+    "w_name": "智原群益6B購01",
+    "stock_id": "3035",
+    "strike": 176.0,
+    "ratio": 10.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044085",
+    "w_name": "玉晶光群益68購02",
+    "stock_id": "3406",
+    "strike": 700.0,
+    "ratio": 7.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044086",
+    "w_name": "玉晶光群益6B購02",
+    "stock_id": "3406",
+    "strike": 740.0,
+    "ratio": 6.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044087",
+    "w_name": "保瑞群益65購01",
+    "stock_id": "6472",
+    "strike": 256.0,
+    "ratio": 66.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044088",
+    "w_name": "台塑化群益66購03",
+    "stock_id": "6505",
+    "strike": 85.0,
+    "ratio": 150.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
   },
   {
     "w_code": "044089",
@@ -149710,6 +151030,46 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044090",
+    "w_name": "力積電群益66購01",
+    "stock_id": "6770",
+    "strike": 52.0,
+    "ratio": 225.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044091",
+    "w_name": "汎銓群益66購03",
+    "stock_id": "6830",
+    "strike": 340.0,
+    "ratio": 12.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044092",
+    "w_name": "松川群益65購04",
+    "stock_id": "7788",
+    "strike": 201.0,
+    "ratio": 60.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044093",
+    "w_name": "南亞凱基65購14",
+    "stock_id": "1303",
+    "strike": 250.0,
+    "ratio": 45.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044094",
     "w_name": "建準凱基5B購01",
     "stock_id": "2421",
@@ -149730,12 +151090,42 @@
     "opt_type": "C"
   },
   {
+    "w_code": "044096",
+    "w_name": "台達電凱基65購21",
+    "stock_id": "2308",
+    "strike": 1000.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044097",
+    "w_name": "國巨凱基65購14",
+    "stock_id": "2327",
+    "strike": 350.0,
+    "ratio": 30.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044098",
     "w_name": "長榮凱基5B購01",
     "stock_id": "2603",
     "strike": 176.21,
     "ratio": 65.0,
     "expiry": "1151109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044099",
+    "w_name": "華邦電凱基68購05",
+    "stock_id": "2344",
+    "strike": 120.0,
+    "ratio": 100.0,
+    "expiry": "1160823",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149750,6 +151140,106 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044100",
+    "w_name": "智邦凱基6B購02",
+    "stock_id": "2345",
+    "strike": 1550.0,
+    "ratio": 4.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044101",
+    "w_name": "金像電凱基65購11",
+    "stock_id": "2368",
+    "strike": 800.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044102",
+    "w_name": "台光電凱基6B購03",
+    "stock_id": "2383",
+    "strike": 3200.0,
+    "ratio": 3.0,
+    "expiry": "1161123",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044103",
+    "w_name": "聯發科凱基65購18",
+    "stock_id": "2454",
+    "strike": 4200.0,
+    "ratio": 3.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044104",
+    "w_name": "晶豪科凱基67購04",
+    "stock_id": "3006",
+    "strike": 200.0,
+    "ratio": 50.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044105",
+    "w_name": "大立光凱基66購08",
+    "stock_id": "3008",
+    "strike": 3800.0,
+    "ratio": 3.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044106",
+    "w_name": "奇鋐凱基65購09",
+    "stock_id": "3017",
+    "strike": 2500.0,
+    "ratio": 3.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044107",
+    "w_name": "日月光凱基67購03",
+    "stock_id": "3711",
+    "strike": 500.0,
+    "ratio": 20.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044108",
+    "w_name": "臻鼎凱基65購17",
+    "stock_id": "4958",
+    "strike": 375.0,
+    "ratio": 35.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044109",
+    "w_name": "今國光凱基65購08",
+    "stock_id": "6209",
+    "strike": 60.0,
+    "ratio": 150.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04410T",
     "w_name": "華新科國票69售01",
     "stock_id": "2492",
@@ -149758,6 +151248,106 @@
     "expiry": "1160903",
     "market": "上市",
     "opt_type": "P"
+  },
+  {
+    "w_code": "044110",
+    "w_name": "光聖凱基65購11",
+    "stock_id": "6442",
+    "strike": 900.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044111",
+    "w_name": "緯穎凱基65購15",
+    "stock_id": "6669",
+    "strike": 1450.0,
+    "ratio": 6.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044112",
+    "w_name": "力積電凱基65購15",
+    "stock_id": "6770",
+    "strike": 50.0,
+    "ratio": 200.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044113",
+    "w_name": "松川凱基66購01",
+    "stock_id": "7788",
+    "strike": 230.0,
+    "ratio": 40.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044114",
+    "w_name": "元金2X富邦68購03",
+    "stock_id": "期元大S&P黃金正2(原名：元大S&P黃金正2)",
+    "strike": 70.0,
+    "ratio": 100.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044115",
+    "w_name": "台股增富邦65購03",
+    "stock_id": "00981A",
+    "strike": 25.0,
+    "ratio": 350.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044116",
+    "w_name": "台股增富邦65購04",
+    "stock_id": "00981A",
+    "strike": 22.0,
+    "ratio": 250.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044117",
+    "w_name": "國巨富邦67購04",
+    "stock_id": "2327",
+    "strike": 420.88,
+    "ratio": 18.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044118",
+    "w_name": "台積電富邦66購06",
+    "stock_id": "2330",
+    "strike": 2200.0,
+    "ratio": 3.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044119",
+    "w_name": "華碩富邦65購02",
+    "stock_id": "2357",
+    "strike": 1060.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
   },
   {
     "w_code": "04411T",
@@ -149770,12 +151360,92 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044120",
+    "w_name": "金像電富邦65購03",
+    "stock_id": "2368",
+    "strike": 1000.0,
+    "ratio": 6.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044121",
+    "w_name": "金像電富邦65購04",
+    "stock_id": "2368",
+    "strike": 880.0,
+    "ratio": 4.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044122",
     "w_name": "鴻海元大5B購01",
     "stock_id": "2317",
     "strike": 278.21,
     "ratio": 18.0,
     "expiry": "1151109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044123",
+    "w_name": "友達富邦65購03",
+    "stock_id": "2409",
+    "strike": 31.0,
+    "ratio": 195.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044124",
+    "w_name": "聯發科富邦66購04",
+    "stock_id": "2454",
+    "strike": 3690.0,
+    "ratio": 1.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044125",
+    "w_name": "元大金富邦65購02",
+    "stock_id": "2885",
+    "strike": 78.0,
+    "ratio": 200.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044126",
+    "w_name": "中信金富邦65購02",
+    "stock_id": "2891",
+    "strike": 95.0,
+    "ratio": 200.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044127",
+    "w_name": "貿聯富邦67購02",
+    "stock_id": "3665",
+    "strike": 1950.0,
+    "ratio": 4.0,
+    "expiry": "1160722",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044128",
+    "w_name": "亞翔富邦66購03",
+    "stock_id": "6139",
+    "strike": 688.88,
+    "ratio": 10.0,
+    "expiry": "1160623",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149800,12 +151470,102 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044130",
+    "w_name": "愛普富邦65購03",
+    "stock_id": "6531",
+    "strike": 680.0,
+    "ratio": 9.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044131",
+    "w_name": "力積電富邦65購04",
+    "stock_id": "6770",
+    "strike": 60.66,
+    "ratio": 120.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044132",
+    "w_name": "臺股指富邦65購25",
+    "stock_id": "臺股指數",
+    "strike": 35000.08,
+    "ratio": 0.2,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044133",
+    "w_name": "臺股指富邦65購26",
+    "stock_id": "臺股指數",
+    "strike": 38000.8,
+    "ratio": 0.2,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044134",
     "w_name": "建準元大5A購01",
     "stock_id": "2421",
     "strike": 242.92,
     "ratio": 30.0,
     "expiry": "1151007",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044135",
+    "w_name": "臺股指富邦65購27",
+    "stock_id": "臺股指數",
+    "strike": 40000.68,
+    "ratio": 0.3,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044136",
+    "w_name": "臺股指富邦65購28",
+    "stock_id": "臺股指數",
+    "strike": 50000.01,
+    "ratio": 0.8,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044137",
+    "w_name": "臺股指富邦66購18",
+    "stock_id": "臺股指數",
+    "strike": 38888.08,
+    "ratio": 0.2,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044138",
+    "w_name": "臺股指富邦68購06",
+    "stock_id": "臺股指數",
+    "strike": 45888.08,
+    "ratio": 0.3,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044139",
+    "w_name": "臺股指富邦6B購07",
+    "stock_id": "臺股指數",
+    "strike": 40000.68,
+    "ratio": 0.2,
+    "expiry": "1161123",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149820,12 +151580,102 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044140",
+    "w_name": "T50正2台新65購20",
+    "stock_id": "00631L",
+    "strike": 23.5,
+    "ratio": 1000.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044141",
+    "w_name": "群臺2X台新65購05",
+    "stock_id": "00685L",
+    "strike": 8.15,
+    "ratio": 1000.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044142",
+    "w_name": "群臺2X台新66購03",
+    "stock_id": "00685L",
+    "strike": 7.7,
+    "ratio": 1000.0,
+    "expiry": "1160623",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044143",
+    "w_name": "台股增台新65購07",
+    "stock_id": "00981A",
+    "strike": 19.0,
+    "ratio": 400.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044144",
+    "w_name": "台股增台新65購08",
+    "stock_id": "00981A",
+    "strike": 21.0,
+    "ratio": 500.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044145",
     "w_name": "昇貿元大5B購01",
     "stock_id": "3305",
     "strike": 161.85,
     "ratio": 22.0,
     "expiry": "1151109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044146",
+    "w_name": "南亞台新65購06",
+    "stock_id": "1303",
+    "strike": 240.0,
+    "ratio": 40.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044147",
+    "w_name": "南亞台新65購07",
+    "stock_id": "1303",
+    "strike": 270.0,
+    "ratio": 40.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044148",
+    "w_name": "聯電台新65購08",
+    "stock_id": "2303",
+    "strike": 95.0,
+    "ratio": 100.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044149",
+    "w_name": "聯電台新65購09",
+    "stock_id": "2303",
+    "strike": 105.0,
+    "ratio": 100.0,
+    "expiry": "1160521",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149840,12 +151690,72 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044150",
+    "w_name": "台達電台新65購12",
+    "stock_id": "2308",
+    "strike": 950.0,
+    "ratio": 7.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044151",
+    "w_name": "台積電台新65購20",
+    "stock_id": "2330",
+    "strike": 2000.0,
+    "ratio": 3.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044152",
+    "w_name": "台積電台新68購06",
+    "stock_id": "2330",
+    "strike": 2130.0,
+    "ratio": 3.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044153",
+    "w_name": "華邦電台新65購09",
+    "stock_id": "2344",
+    "strike": 100.0,
+    "ratio": 100.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044154",
+    "w_name": "華邦電台新65購10",
+    "stock_id": "2344",
+    "strike": 115.0,
+    "ratio": 100.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044155",
     "w_name": "jpp元大5B購03",
     "stock_id": "5284",
     "strike": 331.12,
     "ratio": 9.0,
     "expiry": "1151109",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044156",
+    "w_name": "華碩台新65購03",
+    "stock_id": "2357",
+    "strike": 788.0,
+    "ratio": 10.0,
+    "expiry": "1160521",
     "market": "上市",
     "opt_type": "C"
   },
@@ -149860,6 +151770,26 @@
     "opt_type": "C"
   },
   {
+    "w_code": "044158",
+    "w_name": "金像電台新65購10",
+    "stock_id": "2368",
+    "strike": 780.0,
+    "ratio": 15.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044159",
+    "w_name": "京元電台新65購07",
+    "stock_id": "2449",
+    "strike": 165.0,
+    "ratio": 70.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "04415T",
     "w_name": "群光台新63售01",
     "stock_id": "2385",
@@ -149868,6 +151798,96 @@
     "expiry": "1160304",
     "market": "上市",
     "opt_type": "P"
+  },
+  {
+    "w_code": "044160",
+    "w_name": "盟立台新65購04",
+    "stock_id": "2464",
+    "strike": 125.0,
+    "ratio": 60.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044161",
+    "w_name": "志聖台新65購05",
+    "stock_id": "2467",
+    "strike": 235.0,
+    "ratio": 40.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044162",
+    "w_name": "一詮台新65購03",
+    "stock_id": "2486",
+    "strike": 168.88,
+    "ratio": 79.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044163",
+    "w_name": "奇鋐台新65購07",
+    "stock_id": "3017",
+    "strike": 2200.0,
+    "ratio": 4.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044164",
+    "w_name": "奇鋐台新65購08",
+    "stock_id": "3017",
+    "strike": 2500.0,
+    "ratio": 4.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044165",
+    "w_name": "奇鋐台新65購09",
+    "stock_id": "3017",
+    "strike": 2800.0,
+    "ratio": 4.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044166",
+    "w_name": "晶技台新65購05",
+    "stock_id": "3042",
+    "strike": 120.0,
+    "ratio": 70.0,
+    "expiry": "1160521",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044167",
+    "w_name": "玉晶光台新68購01",
+    "stock_id": "3406",
+    "strike": 800.0,
+    "ratio": 5.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044168",
+    "w_name": "貿聯台新68購03",
+    "stock_id": "3665",
+    "strike": 1600.0,
+    "ratio": 3.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
   },
   {
     "w_code": "044169",
@@ -149890,12 +151910,32 @@
     "opt_type": "P"
   },
   {
+    "w_code": "044170",
+    "w_name": "緯穎台新68購04",
+    "stock_id": "6669",
+    "strike": 1700.0,
+    "ratio": 5.0,
+    "expiry": "1160823",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
     "w_code": "044171",
     "w_name": "旺宏統一6B購02",
     "stock_id": "2337",
     "strike": 56.66,
     "ratio": 39.0,
     "expiry": "1161110",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044172",
+    "w_name": "鴻勁台新65購06",
+    "stock_id": "7769",
+    "strike": 3200.0,
+    "ratio": 3.0,
+    "expiry": "1160521",
     "market": "上市",
     "opt_type": "C"
   },
@@ -150056,6 +152096,16 @@
     "strike": 429.1,
     "ratio": 28.0,
     "expiry": "1151110",
+    "market": "上市",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "044188",
+    "w_name": "臺股指台新65購18",
+    "stock_id": "臺股指數",
+    "strike": 44000.0,
+    "ratio": 0.5,
+    "expiry": "1160521",
     "market": "上市",
     "opt_type": "C"
   },
@@ -488370,16 +490420,6 @@
     "opt_type": "P"
   },
   {
-    "w_code": "72830U",
-    "w_name": "元太凱基5B售03",
-    "stock_id": "8069",
-    "strike": 116.11,
-    "ratio": 0.083,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "P"
-  },
-  {
     "w_code": "72836U",
     "w_name": "東捷群益5B售01",
     "stock_id": "8064",
@@ -488556,56 +490596,6 @@
     "strike": 276.06,
     "ratio": 0.014,
     "expiry": "20261224",
-    "market": "上櫃",
-    "opt_type": "P"
-  },
-  {
-    "w_code": "72902U",
-    "w_name": "擎亞國票5B售03",
-    "stock_id": "8096",
-    "strike": 89.55,
-    "ratio": 0.06,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "P"
-  },
-  {
-    "w_code": "72903U",
-    "w_name": "群聯凱基5B售08",
-    "stock_id": "8299",
-    "strike": 1886.23,
-    "ratio": 0.003,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "P"
-  },
-  {
-    "w_code": "72904U",
-    "w_name": "欣銓台新5B售05",
-    "stock_id": "3264",
-    "strike": 176.49,
-    "ratio": 0.071,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "P"
-  },
-  {
-    "w_code": "72905U",
-    "w_name": "臺慶科台新5B售05",
-    "stock_id": "3357",
-    "strike": 196.62,
-    "ratio": 0.051,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "P"
-  },
-  {
-    "w_code": "72906U",
-    "w_name": "博智群益5B售04",
-    "stock_id": "8155",
-    "strike": 246.32,
-    "ratio": 0.081,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "P"
   },
@@ -492530,6 +494520,146 @@
     "opt_type": "P"
   },
   {
+    "w_code": "73304U",
+    "w_name": "中美晶群益65售02",
+    "stock_id": "5483",
+    "strike": 92.0,
+    "ratio": 0.16,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73305U",
+    "w_name": "均華群益66售02",
+    "stock_id": "6640",
+    "strike": 570.0,
+    "ratio": 0.023,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73306U",
+    "w_name": "威剛群益66售04",
+    "stock_id": "3260",
+    "strike": 225.0,
+    "ratio": 0.01,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73307U",
+    "w_name": "茂綸群益67售04",
+    "stock_id": "6227",
+    "strike": 65.0,
+    "ratio": 0.162,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73308U",
+    "w_name": "倚強群益65售04",
+    "stock_id": "3219",
+    "strike": 79.0,
+    "ratio": 0.075,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73309U",
+    "w_name": "博智群益69售07",
+    "stock_id": "8155",
+    "strike": 99.5,
+    "ratio": 0.106,
+    "expiry": "20270923",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73310U",
+    "w_name": "鈊象群益68售01",
+    "stock_id": "3293",
+    "strike": 710.0,
+    "ratio": 0.015,
+    "expiry": "20270823",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73311U",
+    "w_name": "新應材群益65售02",
+    "stock_id": "4749",
+    "strike": 590.0,
+    "ratio": 0.011,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73312U",
+    "w_name": "萬潤群益66售01",
+    "stock_id": "6187",
+    "strike": 540.0,
+    "ratio": 0.022,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73313U",
+    "w_name": "群聯群益65售10",
+    "stock_id": "8299",
+    "strike": 860.0,
+    "ratio": 0.016,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73314U",
+    "w_name": "漢達群益6A售01",
+    "stock_id": "6620",
+    "strike": 61.0,
+    "ratio": 0.056,
+    "expiry": "20271026",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73315U",
+    "w_name": "雙鴻群益65售02",
+    "stock_id": "3324",
+    "strike": 441.0,
+    "ratio": 0.03,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73316U",
+    "w_name": "群聯元大65售26",
+    "stock_id": "8299",
+    "strike": 1025.0,
+    "ratio": 0.012,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
+    "w_code": "73317U",
+    "w_name": "雙鴻國票66售09",
+    "stock_id": "3324",
+    "strike": 680.0,
+    "ratio": 0.009,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "P"
+  },
+  {
     "w_code": "700019",
     "w_name": "宏捷科統一5C購01",
     "stock_id": "8086",
@@ -494216,26 +496346,6 @@
     "strike": 484.01,
     "ratio": 0.103,
     "expiry": "20261223",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "703062",
-    "w_name": "元太凱基5B購01",
-    "stock_id": "8069",
-    "strike": 270.92,
-    "ratio": 0.155,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "703093",
-    "w_name": "順達中信5B購01",
-    "stock_id": "3211",
-    "strike": 466.51,
-    "ratio": 0.021,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -496520,16 +498630,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "704426",
-    "w_name": "精材元大5B購01",
-    "stock_id": "3374",
-    "strike": 201.82,
-    "ratio": 0.038,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "704427",
     "w_name": "精材元大61購02",
     "stock_id": "3374",
@@ -498220,26 +500320,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "705360",
-    "w_name": "中美晶元大5B購01",
-    "stock_id": "5483",
-    "strike": 113.77,
-    "ratio": 0.036,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "705365",
-    "w_name": "雙鴻元大5B購02",
-    "stock_id": "3324",
-    "strike": 1324.81,
-    "ratio": 0.006,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "705366",
     "w_name": "雙鴻元大5C購02",
     "stock_id": "3324",
@@ -498586,16 +500666,6 @@
     "strike": 99.0,
     "ratio": 0.021,
     "expiry": "20280225",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "705410",
-    "w_name": "沛亨永豐5B購01",
-    "stock_id": "6291",
-    "strike": 415.62,
-    "ratio": 0.015,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -501480,26 +503550,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "706596",
-    "w_name": "中美晶凱基5B購01",
-    "stock_id": "5483",
-    "strike": 172.14,
-    "ratio": 0.101,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "706605",
-    "w_name": "華電網凱基5B購01",
-    "stock_id": "6163",
-    "strike": 83.79,
-    "ratio": 0.152,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "706612",
     "w_name": "弘塑國票5C購01",
     "stock_id": "3131",
@@ -501516,16 +503566,6 @@
     "strike": 3534.94,
     "ratio": 0.003,
     "expiry": "20270325",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "706647",
-    "w_name": "弘塑群益5B購02",
-    "stock_id": "3131",
-    "strike": 3584.04,
-    "ratio": 0.004,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -501560,16 +503600,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "706661",
-    "w_name": "宏觀富邦5B購01",
-    "stock_id": "6568",
-    "strike": 280.42,
-    "ratio": 0.016,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "706662",
     "w_name": "沛亨富邦61購01",
     "stock_id": "6291",
@@ -501596,16 +503626,6 @@
     "strike": 312.34,
     "ratio": 0.015,
     "expiry": "20261228",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "706667",
-    "w_name": "閎康永豐5B購01",
-    "stock_id": "3587",
-    "strike": 362.24,
-    "ratio": 0.037,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -511900,116 +513920,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "709089",
-    "w_name": "世紀*元大5B購01",
-    "stock_id": "5314",
-    "strike": 23.29,
-    "ratio": 0.625,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709090",
-    "w_name": "台特化元大5B購02",
-    "stock_id": "4772",
-    "strike": 395.76,
-    "ratio": 0.051,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709091",
-    "w_name": "博智元大5B購02",
-    "stock_id": "8155",
-    "strike": 541.9,
-    "ratio": 0.02,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709092",
-    "w_name": "智通*元大5B購01",
-    "stock_id": "8932",
-    "strike": 116.63,
-    "ratio": 0.12,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709093",
-    "w_name": "鈊象元大5B購02",
-    "stock_id": "3293",
-    "strike": 810.26,
-    "ratio": 0.019,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709094",
-    "w_name": "群聯元大5B購15",
-    "stock_id": "8299",
-    "strike": 3077.53,
-    "ratio": 0.014,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709095",
-    "w_name": "群聯元大5B購16",
-    "stock_id": "8299",
-    "strike": 3201.62,
-    "ratio": 0.003,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709096",
-    "w_name": "廣穎元大5B購01",
-    "stock_id": "4973",
-    "strike": 151.45,
-    "ratio": 0.04,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709097",
-    "w_name": "雙鴻元大5B購03",
-    "stock_id": "3324",
-    "strike": 1245.72,
-    "ratio": 0.051,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709098",
-    "w_name": "尼克森國票5B購02",
-    "stock_id": "3317",
-    "strike": 109.15,
-    "ratio": 0.121,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709099",
-    "w_name": "朋程國票5B購02",
-    "stock_id": "8255",
-    "strike": 184.63,
-    "ratio": 0.051,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "709100",
     "w_name": "晶宏國票5C購03",
     "stock_id": "3141",
@@ -512100,242 +514010,12 @@
     "opt_type": "C"
   },
   {
-    "w_code": "709111",
-    "w_name": "凌陽創凱基5B購01",
-    "stock_id": "5236",
-    "strike": 209.06,
-    "ratio": 0.037,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709112",
-    "w_name": "博智凱基5B購01",
-    "stock_id": "8155",
-    "strike": 609.88,
-    "ratio": 0.022,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709113",
-    "w_name": "博智凱基5B購02",
-    "stock_id": "8155",
-    "strike": 443.37,
-    "ratio": 0.012,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709114",
-    "w_name": "博智凱基5B購03",
-    "stock_id": "8155",
-    "strike": 541.9,
-    "ratio": 0.017,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709115",
-    "w_name": "群聯凱基5B購05",
-    "stock_id": "8299",
-    "strike": 2878.98,
-    "ratio": 0.002,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709116",
-    "w_name": "群聯凱基5B購06",
-    "stock_id": "8299",
-    "strike": 3276.08,
-    "ratio": 0.003,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709117",
-    "w_name": "群聯凱基5B購07",
-    "stock_id": "8299",
-    "strike": 3077.53,
-    "ratio": 0.003,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709118",
-    "w_name": "雙鴻凱基5B購02",
-    "stock_id": "3324",
-    "strike": 1433.56,
-    "ratio": 0.01,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709119",
-    "w_name": "中光電台新5B購01",
-    "stock_id": "3718",
-    "strike": 89.34,
-    "ratio": 0.252,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "709120",
     "w_name": "中美晶台新61購01",
     "stock_id": "5483",
     "strike": 197.86,
     "ratio": 0.08,
     "expiry": "20270125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709121",
-    "w_name": "原相台新5B購01",
-    "stock_id": "3227",
-    "strike": 262.58,
-    "ratio": 0.052,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709122",
-    "w_name": "博盛台新5B購01",
-    "stock_id": "7712",
-    "strike": 202.49,
-    "ratio": 0.046,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709123",
-    "w_name": "博智台新5B購01",
-    "stock_id": "8155",
-    "strike": 469.97,
-    "ratio": 0.02,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709124",
-    "w_name": "博智台新5B購02",
-    "stock_id": "8155",
-    "strike": 546.82,
-    "ratio": 0.02,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709125",
-    "w_name": "博智台新5B購03",
-    "stock_id": "8155",
-    "strike": 610.37,
-    "ratio": 0.02,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709126",
-    "w_name": "順達台新5B購04",
-    "stock_id": "3211",
-    "strike": 474.29,
-    "ratio": 0.051,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709127",
-    "w_name": "群聯台新5B購09",
-    "stock_id": "8299",
-    "strike": 3305.86,
-    "ratio": 0.006,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709128",
-    "w_name": "群聯台新5B購10",
-    "stock_id": "8299",
-    "strike": 2581.15,
-    "ratio": 0.002,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709129",
-    "w_name": "群聯台新5B購11",
-    "stock_id": "8299",
-    "strike": 2878.98,
-    "ratio": 0.002,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709130",
-    "w_name": "雷科台新5B購01",
-    "stock_id": "6207",
-    "strike": 99.57,
-    "ratio": 0.067,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709131",
-    "w_name": "雷科台新5B購02",
-    "stock_id": "6207",
-    "strike": 129.44,
-    "ratio": 0.089,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709132",
-    "w_name": "廣穎台新5B購01",
-    "stock_id": "4973",
-    "strike": 130.0,
-    "ratio": 0.05,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709133",
-    "w_name": "聯合台新5B購01",
-    "stock_id": "4129",
-    "strike": 99.85,
-    "ratio": 0.105,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709134",
-    "w_name": "鑫科台新5B購01",
-    "stock_id": "3663",
-    "strike": 106.0,
-    "ratio": 0.12,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -512640,16 +514320,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "709165",
-    "w_name": "群聯統一5B購02",
-    "stock_id": "8299",
-    "strike": 3477.11,
-    "ratio": 0.002,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "709166",
     "w_name": "群聯統一63購01",
     "stock_id": "8299",
@@ -512850,56 +514520,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "709186",
-    "w_name": "倚強群益5B購01",
-    "stock_id": "3219",
-    "strike": 122.43,
-    "ratio": 0.102,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709187",
-    "w_name": "原相群益5B購01",
-    "stock_id": "3227",
-    "strike": 319.87,
-    "ratio": 0.084,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709188",
-    "w_name": "博智群益5B購02",
-    "stock_id": "8155",
-    "strike": 492.63,
-    "ratio": 0.03,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709189",
-    "w_name": "博智群益5B購03",
-    "stock_id": "8155",
-    "strike": 601.01,
-    "ratio": 0.02,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709190",
-    "w_name": "華容群益5B購01",
-    "stock_id": "5328",
-    "strike": 49.7,
-    "ratio": 0.352,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "709191",
     "w_name": "新盛力群益61購02",
     "stock_id": "4931",
@@ -512910,62 +514530,12 @@
     "opt_type": "C"
   },
   {
-    "w_code": "709192",
-    "w_name": "群聯群益5B購07",
-    "stock_id": "8299",
-    "strike": 2978.25,
-    "ratio": 0.007,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709193",
-    "w_name": "臺慶科群益5B購03",
-    "stock_id": "3357",
-    "strike": 374.55,
-    "ratio": 0.031,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709194",
-    "w_name": "優群群益5B購01",
-    "stock_id": "3217",
-    "strike": 281.3,
-    "ratio": 0.064,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "709195",
     "w_name": "擎亞群益62購01",
     "stock_id": "8096",
     "strike": 161.2,
     "ratio": 0.04,
     "expiry": "20270225",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709196",
-    "w_name": "寶雅群益5B購01",
-    "stock_id": "5904",
-    "strike": 80.84,
-    "ratio": 0.42,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "709197",
-    "w_name": "鑫科群益5B購02",
-    "stock_id": "3663",
-    "strike": 122.0,
-    "ratio": 0.1,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -614240,42 +615810,982 @@
     "opt_type": "C"
   },
   {
-    "w_code": "726924",
-    "w_name": "金麗科統一5B購01",
-    "stock_id": "3228",
-    "strike": 331.68,
-    "ratio": 0.005,
-    "expiry": "20261125",
+    "w_code": "719561",
+    "w_name": "M31群益68購03",
+    "stock_id": "6643",
+    "strike": 360.0,
+    "ratio": 0.015,
+    "expiry": "20270823",
     "market": "上櫃",
     "opt_type": "C"
   },
   {
-    "w_code": "726925",
-    "w_name": "金麗科統一5B購02",
-    "stock_id": "3228",
-    "strike": 288.88,
-    "ratio": 0.006,
-    "expiry": "20261125",
+    "w_code": "719562",
+    "w_name": "中美晶群益65購01",
+    "stock_id": "5483",
+    "strike": 143.0,
+    "ratio": 0.1,
+    "expiry": "20270524",
     "market": "上櫃",
     "opt_type": "C"
   },
   {
-    "w_code": "726926",
-    "w_name": "金麗科統一5B購03",
-    "stock_id": "3228",
-    "strike": 245.67,
-    "ratio": 0.006,
-    "expiry": "20261125",
+    "w_code": "719563",
+    "w_name": "宜鼎群益65購04",
+    "stock_id": "5289",
+    "strike": 800.0,
+    "ratio": 0.008,
+    "expiry": "20270524",
     "market": "上櫃",
     "opt_type": "C"
   },
   {
-    "w_code": "726927",
-    "w_name": "金麗科統一5B購04",
-    "stock_id": "3228",
-    "strike": 201.68,
+    "w_code": "719564",
+    "w_name": "欣銓群益65購04",
+    "stock_id": "3264",
+    "strike": 158.88,
+    "ratio": 0.035,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719565",
+    "w_name": "信昌電群益6A購02",
+    "stock_id": "6173",
+    "strike": 175.0,
+    "ratio": 0.012,
+    "expiry": "20271026",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719566",
+    "w_name": "威剛群益65購04",
+    "stock_id": "3260",
+    "strike": 268.0,
+    "ratio": 0.054,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719567",
+    "w_name": "茂綸群益65購01",
+    "stock_id": "6227",
+    "strike": 99.0,
+    "ratio": 0.05,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719568",
+    "w_name": "倚強群益66購01",
+    "stock_id": "3219",
+    "strike": 98.0,
+    "ratio": 0.075,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719569",
+    "w_name": "博智群益65購01",
+    "stock_id": "8155",
+    "strike": 198.0,
+    "ratio": 0.07,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719570",
+    "w_name": "鈊象群益65購01",
+    "stock_id": "3293",
+    "strike": 850.0,
+    "ratio": 0.025,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719571",
+    "w_name": "新應材群益65購01",
+    "stock_id": "4749",
+    "strike": 655.0,
+    "ratio": 0.025,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719572",
+    "w_name": "萬潤群益65購02",
+    "stock_id": "6187",
+    "strike": 675.0,
+    "ratio": 0.018,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719573",
+    "w_name": "萬潤群益65購03",
+    "stock_id": "6187",
+    "strike": 815.0,
+    "ratio": 0.008,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719574",
+    "w_name": "群聯群益65購09",
+    "stock_id": "8299",
+    "strike": 1440.0,
+    "ratio": 0.009,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719575",
+    "w_name": "頎邦群益65購07",
+    "stock_id": "6147",
+    "strike": 120.0,
+    "ratio": 0.04,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719576",
+    "w_name": "漢達群益67購04",
+    "stock_id": "6620",
+    "strike": 98.0,
+    "ratio": 0.096,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719577",
+    "w_name": "雙鴻群益68購02",
+    "stock_id": "3324",
+    "strike": 1040.0,
     "ratio": 0.007,
-    "expiry": "20261125",
+    "expiry": "20270823",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719578",
+    "w_name": "雙鴻群益6B購01",
+    "stock_id": "3324",
+    "strike": 945.0,
+    "ratio": 0.006,
+    "expiry": "20271123",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719579",
+    "w_name": "欣銓台新65購05",
+    "stock_id": "3264",
+    "strike": 151.0,
+    "ratio": 0.06,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719580",
+    "w_name": "波若威台新65購02",
+    "stock_id": "3163",
+    "strike": 450.0,
+    "ratio": 0.017,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719581",
+    "w_name": "前鼎台新65購05",
+    "stock_id": "4908",
+    "strike": 135.0,
+    "ratio": 0.07,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719582",
+    "w_name": "威剛台新65購07",
+    "stock_id": "3260",
+    "strike": 280.0,
+    "ratio": 0.019,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719583",
+    "w_name": "威剛台新66購04",
+    "stock_id": "3260",
+    "strike": 300.0,
+    "ratio": 0.023,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719584",
+    "w_name": "家登台新66購02",
+    "stock_id": "3680",
+    "strike": 370.0,
+    "ratio": 0.017,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719585",
+    "w_name": "頎邦台新65購06",
+    "stock_id": "6147",
+    "strike": 133.0,
+    "ratio": 0.07,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719586",
+    "w_name": "雙鴻台新65購04",
+    "stock_id": "3324",
+    "strike": 900.0,
+    "ratio": 0.01,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719587",
+    "w_name": "雙鴻台新65購05",
+    "stock_id": "3324",
+    "strike": 1025.0,
+    "ratio": 0.01,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719588",
+    "w_name": "雙鴻台新65購06",
+    "stock_id": "3324",
+    "strike": 1150.0,
+    "ratio": 0.01,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719589",
+    "w_name": "中美晶凱基65購03",
+    "stock_id": "5483",
+    "strike": 160.0,
+    "ratio": 0.075,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719590",
+    "w_name": "世界凱基66購04",
+    "stock_id": "5347",
+    "strike": 140.0,
+    "ratio": 0.07,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719591",
+    "w_name": "欣銓凱基65購06",
+    "stock_id": "3264",
+    "strike": 180.0,
+    "ratio": 0.06,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719592",
+    "w_name": "威剛凱基65購10",
+    "stock_id": "3260",
+    "strike": 280.0,
+    "ratio": 0.045,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719593",
+    "w_name": "竑騰凱基65購02",
+    "stock_id": "7751",
+    "strike": 1100.0,
+    "ratio": 0.006,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719594",
+    "w_name": "智崴凱基65購01",
+    "stock_id": "5263",
+    "strike": 120.0,
+    "ratio": 0.04,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719595",
+    "w_name": "順達凱基65購03",
+    "stock_id": "3211",
+    "strike": 250.0,
+    "ratio": 0.06,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719596",
+    "w_name": "群聯凱基65購18",
+    "stock_id": "8299",
+    "strike": 1600.0,
+    "ratio": 0.006,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719597",
+    "w_name": "頎邦凱基69購01",
+    "stock_id": "6147",
+    "strike": 160.0,
+    "ratio": 0.04,
+    "expiry": "20270923",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719598",
+    "w_name": "雙鴻凱基65購10",
+    "stock_id": "3324",
+    "strike": 1000.0,
+    "ratio": 0.007,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719599",
+    "w_name": "雙鴻凱基67購07",
+    "stock_id": "3324",
+    "strike": 1200.0,
+    "ratio": 0.008,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719600",
+    "w_name": "雙鴻凱基69購02",
+    "stock_id": "3324",
+    "strike": 1100.0,
+    "ratio": 0.006,
+    "expiry": "20270923",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719601",
+    "w_name": "均豪國泰66購02",
+    "stock_id": "5443",
+    "strike": 80.0,
+    "ratio": 0.1,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719602",
+    "w_name": "波若威國泰66購01",
+    "stock_id": "3163",
+    "strike": 480.0,
+    "ratio": 0.027,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719603",
+    "w_name": "前鼎國泰66購01",
+    "stock_id": "4908",
+    "strike": 148.0,
+    "ratio": 0.03,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719604",
+    "w_name": "胡連國泰66購01",
+    "stock_id": "6279",
+    "strike": 100.0,
+    "ratio": 0.07,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719605",
+    "w_name": "原相國泰66購01",
+    "stock_id": "3227",
+    "strike": 199.0,
+    "ratio": 0.04,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719606",
+    "w_name": "華電網國泰66購01",
+    "stock_id": "6163",
+    "strike": 36.0,
+    "ratio": 0.1,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719607",
+    "w_name": "勤凱國泰66購02",
+    "stock_id": "4760",
+    "strike": 230.0,
+    "ratio": 0.03,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719608",
+    "w_name": "瑞耘國泰66購01",
+    "stock_id": "6532",
+    "strike": 95.0,
+    "ratio": 0.1,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719609",
+    "w_name": "萬潤國泰66購01",
+    "stock_id": "6187",
+    "strike": 890.0,
+    "ratio": 0.013,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719610",
+    "w_name": "臺慶科國泰66購01",
+    "stock_id": "3357",
+    "strike": 182.0,
+    "ratio": 0.066,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719611",
+    "w_name": "廣積國泰66購01",
+    "stock_id": "8050",
+    "strike": 57.5,
+    "ratio": 0.16,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719612",
+    "w_name": "雙鴻國泰66購03",
+    "stock_id": "3324",
+    "strike": 1050.0,
+    "ratio": 0.01,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719613",
+    "w_name": "雙鴻中信68購03",
+    "stock_id": "3324",
+    "strike": 980.0,
+    "ratio": 0.003,
+    "expiry": "20270823",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719614",
+    "w_name": "光頡永豐65購02",
+    "stock_id": "3624",
+    "strike": 90.51,
+    "ratio": 0.05,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719615",
+    "w_name": "宜鼎永豐65購06",
+    "stock_id": "5289",
+    "strike": 1001.0,
+    "ratio": 0.014,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719616",
+    "w_name": "東捷永豐65購04",
+    "stock_id": "8064",
+    "strike": 78.43,
+    "ratio": 0.07,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719617",
+    "w_name": "東捷永豐66購01",
+    "stock_id": "8064",
+    "strike": 89.64,
+    "ratio": 0.05,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719618",
+    "w_name": "順達永豐65購05",
+    "stock_id": "3211",
+    "strike": 190.0,
+    "ratio": 0.03,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719619",
+    "w_name": "聖暉*永豐66購01",
+    "stock_id": "5536",
+    "strike": 630.0,
+    "ratio": 0.01,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719620",
+    "w_name": "環球晶永豐65購17",
+    "stock_id": "6488",
+    "strike": 490.0,
+    "ratio": 0.01,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719621",
+    "w_name": "環球晶永豐66購09",
+    "stock_id": "6488",
+    "strike": 539.0,
+    "ratio": 0.01,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719622",
+    "w_name": "雙鴻永豐66購07",
+    "stock_id": "3324",
+    "strike": 1068.0,
+    "ratio": 0.013,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719623",
+    "w_name": "雙鴻永豐67購03",
+    "stock_id": "3324",
+    "strike": 1280.0,
+    "ratio": 0.01,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719624",
+    "w_name": "雙鴻永豐67購04",
+    "stock_id": "3324",
+    "strike": 895.47,
+    "ratio": 0.003,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719625",
+    "w_name": "大綜元大65購05",
+    "stock_id": "3147",
+    "strike": 296.0,
+    "ratio": 0.018,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719626",
+    "w_name": "安碁元大65購03",
+    "stock_id": "6690",
+    "strike": 200.5,
+    "ratio": 0.044,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719627",
+    "w_name": "宜鼎元大69購04",
+    "stock_id": "5289",
+    "strike": 858.0,
+    "ratio": 0.009,
+    "expiry": "20270923",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719628",
+    "w_name": "萬泰科元大65購01",
+    "stock_id": "6190",
+    "strike": 67.4,
+    "ratio": 0.209,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719629",
+    "w_name": "萬潤元大65購06",
+    "stock_id": "6187",
+    "strike": 781.0,
+    "ratio": 0.008,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719630",
+    "w_name": "群聯元大65購24",
+    "stock_id": "8299",
+    "strike": 1730.0,
+    "ratio": 0.004,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719631",
+    "w_name": "群聯元大65購25",
+    "stock_id": "8299",
+    "strike": 1595.0,
+    "ratio": 0.004,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719632",
+    "w_name": "雙鴻元大65購26",
+    "stock_id": "3324",
+    "strike": 1075.0,
+    "ratio": 0.009,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719633",
+    "w_name": "雙鴻元大65購27",
+    "stock_id": "3324",
+    "strike": 1175.0,
+    "ratio": 0.009,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719634",
+    "w_name": "雙鴻元大65購28",
+    "stock_id": "3324",
+    "strike": 1195.0,
+    "ratio": 0.008,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719635",
+    "w_name": "雙鴻元大65購29",
+    "stock_id": "3324",
+    "strike": 971.0,
+    "ratio": 0.008,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719636",
+    "w_name": "信昌電國票65購07",
+    "stock_id": "6173",
+    "strike": 150.0,
+    "ratio": 0.045,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719637",
+    "w_name": "茂綸國票66購04",
+    "stock_id": "6227",
+    "strike": 120.0,
+    "ratio": 0.08,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719638",
+    "w_name": "耕興國票66購02",
+    "stock_id": "6146",
+    "strike": 220.0,
+    "ratio": 0.04,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719639",
+    "w_name": "晶呈國票66購02",
+    "stock_id": "4768",
+    "strike": 280.0,
+    "ratio": 0.036,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719640",
+    "w_name": "新盛力國票66購01",
+    "stock_id": "4931",
+    "strike": 180.0,
+    "ratio": 0.049,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719641",
+    "w_name": "聖暉*國票66購02",
+    "stock_id": "5536",
+    "strike": 800.0,
+    "ratio": 0.016,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719642",
+    "w_name": "磐亞國票66購03",
+    "stock_id": "4707",
+    "strike": 30.0,
+    "ratio": 0.2,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719643",
+    "w_name": "雙鴻國票66購07",
+    "stock_id": "3324",
+    "strike": 1000.0,
+    "ratio": 0.011,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719644",
+    "w_name": "雙鴻國票66購08",
+    "stock_id": "3324",
+    "strike": 1200.0,
+    "ratio": 0.013,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719645",
+    "w_name": "寶雅*國票65購02",
+    "stock_id": "5904",
+    "strike": 80.0,
+    "ratio": 0.16,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719646",
+    "w_name": "中美晶富邦65購02",
+    "stock_id": "5483",
+    "strike": 190.0,
+    "ratio": 0.035,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719647",
+    "w_name": "弘塑富邦67購01",
+    "stock_id": "3131",
+    "strike": 1900.0,
+    "ratio": 0.003,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719648",
+    "w_name": "宏捷科富邦67購03",
+    "stock_id": "8086",
+    "strike": 96.88,
+    "ratio": 0.035,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719649",
+    "w_name": "宜鼎富邦68購03",
+    "stock_id": "5289",
+    "strike": 1150.0,
+    "ratio": 0.006,
+    "expiry": "20270823",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719650",
+    "w_name": "威剛富邦65購01",
+    "stock_id": "3260",
+    "strike": 380.0,
+    "ratio": 0.028,
+    "expiry": "20270524",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719651",
+    "w_name": "博智富邦67購01",
+    "stock_id": "8155",
+    "strike": 261.66,
+    "ratio": 0.023,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719652",
+    "w_name": "萬潤富邦66購03",
+    "stock_id": "6187",
+    "strike": 701.88,
+    "ratio": 0.004,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719653",
+    "w_name": "萬潤富邦67購05",
+    "stock_id": "6187",
+    "strike": 787.88,
+    "ratio": 0.006,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719654",
+    "w_name": "萬潤富邦68購01",
+    "stock_id": "6187",
+    "strike": 897.88,
+    "ratio": 0.005,
+    "expiry": "20270823",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719655",
+    "w_name": "雙鴻富邦66購05",
+    "stock_id": "3324",
+    "strike": 990.88,
+    "ratio": 0.005,
+    "expiry": "20270623",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719656",
+    "w_name": "雙鴻富邦67購04",
+    "stock_id": "3324",
+    "strike": 1197.88,
+    "ratio": 0.006,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719657",
+    "w_name": "雙鴻富邦67購05",
+    "stock_id": "3324",
+    "strike": 1119.88,
+    "ratio": 0.005,
+    "expiry": "20270723",
+    "market": "上櫃",
+    "opt_type": "C"
+  },
+  {
+    "w_code": "719658",
+    "w_name": "雙鴻富邦67購06",
+    "stock_id": "3324",
+    "strike": 1050.88,
+    "ratio": 0.005,
+    "expiry": "20270723",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -615230,32 +617740,12 @@
     "opt_type": "C"
   },
   {
-    "w_code": "738131",
-    "w_name": "中光電統一5B購01",
-    "stock_id": "3718",
-    "strike": 156.83,
-    "ratio": 0.026,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "738135",
     "w_name": "台燿統一5C購02",
     "stock_id": "6274",
     "strike": 428.25,
     "ratio": 0.007,
     "expiry": "20261228",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "738137",
-    "w_name": "亞信統一5B購01",
-    "stock_id": "3169",
-    "strike": 118.8,
-    "ratio": 0.015,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -615280,16 +617770,6 @@
     "opt_type": "C"
   },
   {
-    "w_code": "738144",
-    "w_name": "順達統一5B購02",
-    "stock_id": "3211",
-    "strike": 505.87,
-    "ratio": 0.007,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "738145",
     "w_name": "順達統一5C購02",
     "stock_id": "3211",
@@ -615300,32 +617780,12 @@
     "opt_type": "C"
   },
   {
-    "w_code": "738150",
-    "w_name": "漢科統一5B購01",
-    "stock_id": "3402",
-    "strike": 181.78,
-    "ratio": 0.023,
-    "expiry": "20261125",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
     "w_code": "738151",
     "w_name": "漢科統一5C購01",
     "stock_id": "3402",
     "strike": 181.01,
     "ratio": 0.014,
     "expiry": "20261228",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "738152",
-    "w_name": "精測統一5B購01",
-    "stock_id": "6510",
-    "strike": 1679.82,
-    "ratio": 0.002,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -615346,16 +617806,6 @@
     "strike": 147.31,
     "ratio": 0.012,
     "expiry": "20270426",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "738155",
-    "w_name": "擎亞統一5B購01",
-    "stock_id": "8096",
-    "strike": 49.16,
-    "ratio": 0.066,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
@@ -616066,16 +618516,6 @@
     "strike": 146.53,
     "ratio": 0.061,
     "expiry": "20261224",
-    "market": "上櫃",
-    "opt_type": "C"
-  },
-  {
-    "w_code": "739913",
-    "w_name": "旺矽國票5B購01",
-    "stock_id": "6223",
-    "strike": 2491.49,
-    "ratio": 0.005,
-    "expiry": "20261125",
     "market": "上櫃",
     "opt_type": "C"
   },
